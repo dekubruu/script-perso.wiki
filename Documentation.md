@@ -23,7 +23,7 @@
   ```
 
 ### **1.3 Génération d’un rapport récapitulatif**
-- **Objectif** : Produire un rapport synthétique des stocks par catégorie avec des totaux globaux.
+- **Objectif** : Produire un rapport des stocks par catégorie avec des totaux globaux.
 - **Détails** :
   - Calcule la quantité totale et la valeur totale par catégorie.
   - Ajoute une ligne de total global (quantité totale et valeur totale pour toutes les catégories).
@@ -43,8 +43,8 @@
   - Aide à la structuration et à la rédaction de la documentation.
 
 ### **2.2 Expérience avec ChatGPT**
-- **Points positifs** :
-  - Gain de temps considérable pour la génération et l’amélioration du code.
+- **Points positifs** : 
+  - Correction complètes et optimisation des modules consolidation.py, recherche.py, et rapport.py.
   - Assistance précieuse dans la résolution des problèmes rencontrés lors de l’élaboration du projet.
   - Propositions pertinentes pour structurer le projet de manière modulaire.
 
@@ -52,16 +52,8 @@
   - Certaines adaptations manuelles ont été nécessaires pour que le code fonctionne selon les besoins précis.
   - Les chemins d’accès et les noms des fichiers ont dû être ajustés manuellement.
 
-### **2.3 Exemples concrets de l’utilisation de ChatGPT**
-- **Génération initiale des modules** :
-  - Le module `consolidation.py` a été créé rapidement avec une vérification automatique des colonnes des fichiers CSV.
-  - ChatGPT a proposé une gestion des erreurs claire, incluant l’utilisation de logs pour chaque opération.
-
-- **Correction de commandes** :
-  - La commande de consolidation initiale proposée ne correspondait pas exactement aux besoins (problème de chemins relatifs). Une correction a été apportée suite aux tests.
-
 ---
 
 ## **Conclusion**
-L’utilisation de l’IA a permis d’accélérer le développement du projet et d’assurer une documentation claire. Bien que certaines interventions humaines aient été nécessaires pour ajuster le code, l’IA s’est révélée très efficace pour produire une base solide rapidement.
+L’utilisation de l’IA a permis d’accélérer le développement du projet et d’assurer une documentation claire. Bien que certaines corrections aient été nécessaires pour ajuster le code, l’IA s’est révélée très efficace pour produire une base solide rapidement.
 
