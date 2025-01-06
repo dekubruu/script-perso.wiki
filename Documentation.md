@@ -1,5 +1,3 @@
-# Documentation pour le Wiki GitHub
-
 ## **1. Fonctionnalités (SMART)**
 
 ### **1.1 Consolidation des fichiers CSV**
