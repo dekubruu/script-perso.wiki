@@ -44,7 +44,8 @@
 ### **2.1 Outils d’IA utilisés**
 
 - **ChatGPT** :
-  - Utilisé pour générer rapidement le code des différents modules (`main.py`, `consolidation.py`, `recherche.py`, et `rapport.py`).
+  - Utilisé pour générer rapidement deux fichiers csv.
+  - Optimiser le code principal
   - Aide à la structuration et à la rédaction de la documentation.
 
 ---
@@ -53,8 +54,8 @@
 
 - **Points positifs** :
   - Génération rapide et efficace du code.
-  - Correction complète et optimisation des modules.
-  - Assistance précieuse dans la résolution des problèmes rencontrés lors de l’élaboration du projet.
+  - Correction et optimisation des modules.
+  - Assistance précieuse dans la résolution des problèmes rencontrés.
   - Propositions pertinentes pour structurer le projet de manière modulaire.
 
 - **Points négatifs** :
