@@ -9,7 +9,6 @@
   - Les fichiers consolidés sont enregistrés dans `src/resultats/fusionne.csv`.
 - **Commande d’utilisation** :
   ```bash
-  cd src
   python main.py fusion --sources ../data/categorie1.csv ../data/categorie2.csv
   ```
 
@@ -22,7 +21,6 @@
   - Affiche les résultats directement dans la console.
 - **Commande d’utilisation** :
   ```bash
-  cd src
   python main.py recherche --champ Produit --valeur Pomme
   ```
 
@@ -36,7 +34,6 @@
   - Le rapport est enregistré dans le chemin indiqué par l’utilisateur.
 - **Commande d’utilisation** :
   ```bash
-  cd src
   python main.py rapport --export resultats/rapport_personnalise.csv
   ```
 
